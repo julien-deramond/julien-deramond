@@ -43,6 +43,10 @@ Open source tools for design systems and upstream contributions. [Bootstrap](htt
 
 <p align="center">
   <a href="https://github.com/sponsors/julien-deramond/" aria-label="Go to Julien's GitHub Sponsors page">
-    <img src="https://cdn.jsdelivr.net/gh/julien-deramond/static/sponsors.svg" alt="Julien Déramond's sponsors">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/julien-deramond/static/sponsors-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/julien-deramond/static/sponsors-light.svg">
+      <img src="https://cdn.jsdelivr.net/gh/julien-deramond/static/sponsors-light.svg" alt="Julien Déramond's sponsors">
+    </picture>
   </a>
 </p>
