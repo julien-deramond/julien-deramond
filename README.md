@@ -9,11 +9,11 @@
 Open source tools for design systems and upstream contributions. [Bootstrap](https://getbootstrap.com/) core team. Creator of [Open {re}Source](https://openresource.dev/). Design System Tech Lead at Thales.
 
 <p>
-  <a href="https://github.com/julien-deramond"><img alt="GitHub: julien-deramond" src="https://img.shields.io/badge/GitHub-julien--deramond-3AB9BF?style=flat&logo=github&logoColor=white&labelColor=16181E"></a>
-  <a href="https://bsky.app/profile/deramond.dev"><img alt="Bluesky: deramond.dev" src="https://img.shields.io/badge/Bluesky-deramond.dev-3AB9BF?style=flat&logo=bluesky&logoColor=white&labelColor=16181E"></a>
-  <a href="https://twitter.com/julienDeramond"><img alt="X: @JulienDeramond" src="https://img.shields.io/badge/X-%40JulienDeramond-3AB9BF?style=flat&logo=x&logoColor=white&labelColor=16181E"></a>
-  <a href="https://www.linkedin.com/in/julienderamond"><img alt="LinkedIn: julienderamond" src="https://img.shields.io/badge/LinkedIn-julienderamond-3AB9BF?style=flat&logo=linkedin&logoColor=white&labelColor=16181E"></a>
-  <a href="https://www.twitch.tv/julienunderscore"><img alt="Twitch: julienunderscore" src="https://img.shields.io/badge/Twitch-julienunderscore-3AB9BF?style=flat&logo=twitch&logoColor=white&labelColor=16181E"></a>
+  <a href="https://github.com/julien-deramond"><img alt="GitHub: julien-deramond" src="https://img.shields.io/badge/GitHub-julien--deramond-424448?style=flat&logo=github&logoColor=white&labelColor=27292B"></a>
+  <a href="https://bsky.app/profile/deramond.dev"><img alt="Bluesky: deramond.dev" src="https://img.shields.io/badge/Bluesky-deramond.dev-424448?style=flat&logo=bluesky&logoColor=white&labelColor=27292B"></a>
+  <a href="https://twitter.com/julienDeramond"><img alt="X: @JulienDeramond" src="https://img.shields.io/badge/X-%40JulienDeramond-424448?style=flat&logo=x&logoColor=white&labelColor=27292B"></a>
+  <a href="https://www.linkedin.com/in/julienderamond"><img alt="LinkedIn: julienderamond" src="https://img.shields.io/badge/LinkedIn-julienderamond-424448?style=flat&logo=linkedin&logoColor=white&labelColor=27292B"></a>
+  <a href="https://www.twitch.tv/julienunderscore"><img alt="Twitch: julienunderscore" src="https://img.shields.io/badge/Twitch-julienunderscore-424448?style=flat&logo=twitch&logoColor=white&labelColor=27292B"></a>
 </p>
 
 <p align="center">
@@ -30,7 +30,7 @@ Open source tools for design systems and upstream contributions. [Bootstrap](htt
 ## Sponsors
 
 <p>
-  <a href="https://www.buymeacoffee.com/ju.lien"><img alt="Buy Me a Coffee: ju.lien" src="https://img.shields.io/badge/Buy_Me_a_Coffee-ju.lien-2D7579?style=flat&logo=buymeacoffee&logoColor=white&labelColor=16181E"></a>
+  <a href="https://www.buymeacoffee.com/ju.lien"><img alt="Buy Me a Coffee: ju.lien" src="https://img.shields.io/badge/Buy_Me_a_Coffee-ju.lien-424448?style=flat&logo=buymeacoffee&logoColor=white&labelColor=27292B"></a>
 </p>
 
 <p align="center">
