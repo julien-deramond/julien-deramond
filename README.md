@@ -23,8 +23,16 @@ Open source tools for design systems and upstream contributions. [Bootstrap](htt
 ## Stats
 
 <p align="left">
-  <a href="http://www.github.com/julien-deramond"><img src="https://raw.githubusercontent.com/julien-deramond/julien-deramond/refs/heads/main/profile/stats.svg" alt="Julien Déramond's GitHub stats" width="420px"></a>
-  <a href="http://www.github.com/julien-deramond"><img src="https://github-readme-streak-stats-xi-bice.vercel.app/?user=julien-deramond&stroke=000&background=white&ring=000&fire=000&currStreakNum=000&currStreakLabel=000&sideNums=000&sideLabels=000&dates=000&hide_border=true" alt="Julien Déramond's GitHub contribution streak" width="420px"></a>
+  <a href="http://www.github.com/julien-deramond"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/stats-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="profile/stats-light.svg">
+    <img src="profile/stats-light.svg" alt="Julien Déramond's GitHub stats" width="420px">
+  </picture></a>
+  <a href="http://www.github.com/julien-deramond"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats-xi-bice.vercel.app/?user=julien-deramond&stroke=e9e8e5&background=1a1918&ring=e9e8e5&fire=e9e8e5&currStreakNum=e9e8e5&currStreakLabel=e9e8e5&sideNums=e9e8e5&sideLabels=e9e8e5&dates=e9e8e5&hide_border=true">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats-xi-bice.vercel.app/?user=julien-deramond&stroke=141416&background=fcfcfd&ring=141416&fire=141416&currStreakNum=141416&currStreakLabel=141416&sideNums=141416&sideLabels=141416&dates=141416&hide_border=true">
+    <img src="https://github-readme-streak-stats-xi-bice.vercel.app/?user=julien-deramond&stroke=141416&background=fcfcfd&ring=141416&fire=141416&currStreakNum=141416&currStreakLabel=141416&sideNums=141416&sideLabels=141416&dates=141416&hide_border=true" alt="Julien Déramond's GitHub contribution streak" width="420px">
+  </picture></a>
 </p>
 
 ## Sponsors
