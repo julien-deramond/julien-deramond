@@ -1,7 +1,8 @@
 <p align="center">
   <picture>
-    <source srcset=".github/header.svg" type="image/svg+xml">
-    <img src=".github/header.png" width="830" alt="Julien Déramond. Design systems at work. Open source at home.">
+    <source media="(prefers-color-scheme: dark)" srcset=".github/header-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset=".github/header-light.svg">
+    <img src=".github/header-light.png" width="830" alt="Julien Déramond. Design systems at work. Open source at home.">
   </picture>
 </p>
 
