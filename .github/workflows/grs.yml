@@ -11,12 +11,21 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Generate stats card
-        uses: stats-organization/github-readme-stats-action@v2
+      # One card per GitHub theme, in ink on the paper of that theme (#141416 on #fcfcfd, #e9e8e5 on #1a1918).
+      - name: Generate stats card (light)
+        uses: stats-organization/github-readme-stats-action@2c498845f71017821efaad14293ebc736156ef21 # v2.1.0
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&hide=&count_private=true&title_color=000&text_color=000&icon_color=000&bg_color=fff&hide_border=true&show_icons=true
-          path: profile/stats.svg
+          options: username=${{ github.repository_owner }}&show_icons=true&hide=&count_private=true&title_color=141416&text_color=141416&icon_color=141416&ring_color=141416&bg_color=fcfcfd&hide_border=true
+          path: profile/stats-light.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate stats card (dark)
+        uses: stats-organization/github-readme-stats-action@2c498845f71017821efaad14293ebc736156ef21 # v2.1.0
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&hide=&count_private=true&title_color=e9e8e5&text_color=e9e8e5&icon_color=e9e8e5&ring_color=e9e8e5&bg_color=1a1918&hide_border=true
+          path: profile/stats-dark.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Commit cards
