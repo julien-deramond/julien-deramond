@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Julien D&#233;ramond&#39;s GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 98, Total Commits  (last year) : 1823, Total PRs: 2627, Total Issues: 1144, Contributed to (last year): 31</desc>
+        <desc id="descId">Total Stars Earned: 98, Total Commits  (last year) : 1841, Total PRs: 2642, Total Issues: 1153, Contributed to (last year): 31</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 29.020331095036518;
+        stroke-dashoffset: 29.007319101832948;
       }
     }
   
@@ -214,7 +214,7 @@
         x="224.01"
         y="12.5"
         data-testid="issues"
-      >1.1k</text>
+      >1.2k</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
